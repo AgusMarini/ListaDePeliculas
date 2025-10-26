@@ -1,0 +1,10 @@
+<section class="movies-list">
+<h2>Películas cargadas</h2>
+<div class="list">
+    @for(m of peliculas();track m.id){
+         <app-pelicula-card-component [pelicula]="m"></app-pelicula-card-component>
+    }@empty {
+        <p>No hay peliculas</p>
+    }
+</div>
+</section>

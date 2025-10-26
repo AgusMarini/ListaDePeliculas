@@ -1,0 +1,8 @@
+.movie-card {
+  cursor: pointer;
+  color: brown;
+  transition: all;
+}
+.movie-card:hover{
+    background-color: burlywood;
+}

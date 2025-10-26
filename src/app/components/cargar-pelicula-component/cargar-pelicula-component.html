@@ -1,0 +1,58 @@
+<section class="form-container">
+  <h2>Cargar nueva película</h2>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+
+    <!-- Campo: Título -->
+    <div class="form-group">
+      <label for="title">Título</label>
+      <input
+        id="title"
+        type="text"
+        formControlName="title"
+        [class.invalid]="form.get('title')?.touched && form.get('title')?.invalid"
+        [class.valid]="form.get('title')?.touched && form.get('title')?.valid">
+
+      @if(form.get('title')?.touched && form.get('title')?.invalid) {
+        <small class="error-text">Debe tener al menos 3 caracteres</small>
+      }
+    </div>
+
+    <!-- Campo: Descripción -->
+    <div class="form-group">
+      <label for="description">Descripción</label>
+      <textarea
+        id="description"
+        formControlName="description"
+        rows="3"
+        [class.invalid]="form.get('description')?.touched && form.get('description')?.invalid"
+        [class.valid]="form.get('description')?.touched && form.get('description')?.valid">
+      </textarea>
+
+      @if(form.get('description')?.touched && form.get('description')?.invalid) {
+        <small class="error-text">Este campo es obligatorio</small>
+      }
+    </div>
+
+    <!-- Campo: Duración -->
+    <div class="form-group">
+      <label for="duration">Duración (min)</label>
+      <input
+        id="duration"
+        type="number"
+        formControlName="duration"
+        [class.invalid]="form.get('duration')?.touched && form.get('duration')?.invalid"
+        [class.valid]="form.get('duration')?.touched && form.get('duration')?.valid">
+
+      @if(form.get('duration')?.touched && form.get('duration')?.invalid) {
+        <small class="error-text">Debe ser entre 30 y 300 minutos</small>
+      }
+    </div>
+
+    <!-- Botón -->
+    <div class="form-actions">
+      <button type="submit" [disabled]="form.invalid">Guardar Película</button>
+    </div>
+
+  </form>
+</section>

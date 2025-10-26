@@ -1,0 +1,15 @@
+h2{
+    color: aliceblue;
+}
+button{
+    background-color: #b6653f;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    color: aliceblue;
+    transition: all;
+}
+button:hover{
+   background-color: #af6f51;
+}

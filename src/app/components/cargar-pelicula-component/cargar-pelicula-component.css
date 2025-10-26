@@ -1,0 +1,71 @@
+/* Contenedor general */
+.form-container {
+  background: #b6653f;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  max-width: 600px;
+  margin: 2rem auto;
+  font-family: Arial, sans-serif;
+}
+
+/* Grupos de campos */
+.form-group {
+  margin-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Etiquetas */
+label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* Inputs y textarea */
+input, textarea {
+  padding: 0.7rem;
+  border-radius: 6px;
+  border: 1.5px solid #ccc;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Estilos dinámicos */
+input.invalid, textarea.invalid {
+  border-color: #d93025;
+  box-shadow: 0 0 4px rgba(217,48,37,0.4);
+}
+
+input.valid, textarea.valid {
+  border-color: #34a853;
+  box-shadow: 0 0 4px rgba(52,168,83,0.3);
+}
+
+/* Mensajes de error */
+.error-text {
+  color: #d93025;
+  font-size: 0.85rem;
+  margin-top: 0.4rem;
+}
+
+/* Botón */
+button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.8rem 1.8rem;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #125a9e;
+  transform: scale(1.03);
+}
+
+button:disabled {
+  background-color: #b0bec5;
+  cursor: not-allowed;
+}

@@ -1,0 +1,9 @@
+<section class="movie-detail">
+@if(pelicula()){
+    <h2>{{pelicula()!.title}}</h2>
+    <p><strong>Duracion: </strong>{{pelicula()!.duration}} min</p>
+    <p><strong>Descripción: </strong>{{pelicula()!.description}}</p>
+}@else {
+    <p>Cargando detalles de la pelicula</p>
+}
+</section>
